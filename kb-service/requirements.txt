@@ -1,0 +1,7 @@
+chromadb==0.6.3
+nltk==3.9.1
+openai==1.63.2
+ollama==0.4.7
+ddtrace==3.1.0
+pytest==8.0.2
+posthog>=2.4.0,<6.0.0
